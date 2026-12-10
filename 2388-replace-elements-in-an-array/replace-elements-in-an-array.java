@@ -8,8 +8,10 @@ class Solution {
         for (int[] op : operations) {
             if (map.containsKey(op[0])) {
                 int index = map.get(op[0]);
+                map.remove(op[0]);
                 nums[index] = op[1];
                 map.put(op[1], index);
+
             }
         }
 
